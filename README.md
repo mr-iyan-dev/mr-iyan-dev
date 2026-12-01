@@ -83,9 +83,9 @@ I love working with modern frontend technologies to create interfaces that are n
 
 ## 📊 GitHub Activity
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=IssaDev&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/IssaDev)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=IssaDev&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/mr-iyan-dev)
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IssaDev&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/IssaDev)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IssaDev&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/mr-iyan-dev)
 
 ---
 
