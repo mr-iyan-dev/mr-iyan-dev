@@ -1,24 +1,24 @@
-## Hi 👋, I'm Issa Ramadhan(IssaDev)
-### Software Engineer | Full-Stack Developer
+# Hi 👋, I'm Issa Ramadhan (IssaDev)
 
-I'm a passionate software engineer who enjoys building scalable web and mobile applications.  
-I focus on clean architecture, performance, and real-world problem solving.
+### 🚀 Frontend Engineer | React & Next.js Developer
 
----
+I’m a passionate Frontend Engineer focused on building **modern, responsive, scalable, and user-friendly web applications**.
 
-## 🚀 About Me
-- 💻 Full-stack developer (Web & Mobile)
-- ⚛️ Frontend: React, Next.js, Tailwind, shadcn/ui
-- 📱 Mobile: Flutter
-- 🔧 Backend: Node.js, REST APIs
-- 💳 Payments: M-Pesa, AzamPay, Pesapal
-- 🗄️ Databases: PostgreSQL, Firestore
-- 🛠️ Tools: Git, Docker, Firebase
+I enjoy transforming ideas and designs into functional digital experiences, with a strong focus on clean code, reusable components, UI consistency, performance, and accessibility.
+
+I love working with modern frontend technologies to create interfaces that are not only visually appealing but also intuitive and efficient.
 
 ---
 
-## 🧠 Currently Working On
-- Admin dashboards and internal tools
+## 👨‍💻 About Me
+
+- ⚛️ Specialized in **React.js and Next.js** development.
+- 🎨 Passionate about building clean, modern, and responsive user interfaces.
+- 🧩 Experienced in reusable components and scalable frontend architecture.
+- 📱 Focused on responsive design and cross-device experiences.
+- ⚡ Interested in web performance, optimization, and best practices.
+- 🔗 Experienced in integrating REST APIs and managing application state.
+- 🚀 Always exploring modern frontend tools and technologies.
 
 ---
 
@@ -26,58 +26,77 @@ I focus on clean architecture, performance, and real-world problem solving.
 
 **Languages**
 - TypeScript
-- JavaScript
-- Dart
+- JavaScript (ES6+)
+- HTML5
+- CSS3
 
-**Frameworks & Libraries**
-- React / Next.js
-- Flutter
-- Zustand
+**Frontend Frameworks & Libraries**
+- React.js
+- Next.js
+- Tailwind CSS
 - shadcn/ui
+- Zustand
+- React Hook Form
+- Zod
+- TanStack Query
+- Lucide React
 
-**Infrastructure**
+**UI & Styling**
+- Responsive Web Design
+- Component-Based Architecture
+- Design Systems
+- Modern UI/UX
+- CSS Animations
+- Framer Motion
+
+**Tools & Integration**
+- Git & GitHub
+- REST API Integration
 - Firebase
-- REST APIs
-- CI/CD basics
+- Postman
+- Figma
+- pnpm
+- CI/CD
+
+---
+
+## 🚀 What I Build
+
+- **Modern Web Applications** – Responsive, interactive, and scalable web interfaces.
+- **Admin Dashboards** – Data-driven dashboards, analytics, charts, and management systems.
+- **SaaS Platforms** – Multi-module applications with reusable components and scalable architecture.
+- **Interactive Forms** – Dynamic forms with validation, file uploads, and complex workflows.
+- **API-Driven Applications** – Seamless integration with backend services and REST APIs.
+- **Design-to-Code Interfaces** – Translating UI/UX designs into pixel-conscious frontend experiences.
 
 ---
 
 ## 📌 Featured Projects
 
 - 🍔 **Food Delivery Platform**  
-  Multi-role system (Customer, Restaurant, Driver, Admin)
-- 💰 **Mobile Payment Integrations**  
-  M-Pesa, AzamPay, Pesapal with callbacks & transaction logs
+  A multi-role platform featuring customer, restaurant, driver, and administrator interfaces.
+
 - 📊 **Audit Management System**  
-  Risk ratings, findings, reports, and workflows
+  A comprehensive enterprise application featuring dashboards, risk analytics, reports, and workflow management.
 
 ---
 
-## 📫 Get in Touch
+## 📊 GitHub Activity
 
-- GitHub: [https://github.com/your-username](https://github.com/mr-iyan-dev)
-- Email: iyanonly99@gmail.com
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=IssaDev&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/IssaDev)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IssaDev&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/IssaDev)
 
 ---
 
-###
+## 📫 Let's Connect
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-</div>
+- 📧 Email: **iyanonly99@gmail.com**
 
-###
+---
 
-⭐️ *Feel free to explore my repositories and reach out if you'd like to collaborate.*
+### 💡 My Development Philosophy
+
+> Great frontend development is more than writing code. It's about creating meaningful user experiences through thoughtful design, clean architecture, and well-engineered interfaces.
+
+⭐ Feel free to explore my repositories, check out my projects, and connect with me for collaboration!
